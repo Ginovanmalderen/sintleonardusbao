@@ -35,4 +35,4 @@ Disallow: /
 User-agent: omgili
 Disallow: /
 
-Sitemap: https://gvbszoutleeuw.be/sitemap.xml
+Sitemap: https://sintleonardus.aurascholen.be/sitemap.xml
