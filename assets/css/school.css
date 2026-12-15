@@ -1,0 +1,121 @@
+/* Sint-Leonardus BaO – Zoutleeuw — schoolspecifiek. Laadt na aura-base.css.
+   Alleen de verschillen met het gedeelde systeem; componenten zelf staan in
+   ~/brand/aura-scholen/web/aura-base.css en worden daar gewijzigd, niet hier. */
+
+/* Zeven navigatie-items plus de CTA: het label 'Documenten' en 'Onze school'
+   duwen de knop anders 70 px buiten de container. Iets compactere nav-
+   typografie houdt alles binnen de 1280 px zonder labels in te korten. */
+@media (min-width:1041px){
+  .nav ul{gap:2px}
+  .nav a{font-size:.93rem; letter-spacing:.02em}
+  .nav .btn{padding:11px 14px; font-size:.82rem; margin-left:2px}
+}
+
+/* Hero met de klasfoto (15-12-2026, Johan): de leeuw staat niet meer in de hero, de foto
+   (welkom-044) wel. 4:3 in plaats van het staande 4/3.4 uit de base, omdat de klasfoto
+   3:2 is en anders een kwart van haar breedte verliest. */
+.hero-visual .foto{aspect-ratio:4/3}
+
+/* Uitnodiging van de leerlingenraad in de sectie Welkom: een miniatuur; een klik opent
+   het lichtkader met de volledige afbeelding, nog een klik (of Esc) sluit het en zet
+   je terug op de miniatuur. Zonder JavaScript werkt het ook, via :target. */
+.poster{margin:0; justify-self:center; align-self:center; width:100%; max-width:360px}
+.poster a{display:block; border-radius:var(--r-lg); overflow:hidden; box-shadow:var(--shadow-md); cursor:zoom-in; transition:transform .18s ease, box-shadow .18s ease}
+.poster a:hover{transform:translateY(-2px); box-shadow:var(--shadow-lg)}
+.poster a:focus-visible{outline:3px solid var(--oranje-200); outline-offset:3px}
+.poster img{display:block; width:100%; height:auto}
+.lichtkader{display:none}
+.lichtkader:target{display:grid; place-items:center; position:fixed; inset:0; z-index:1200; padding:clamp(16px,4vw,48px); background:rgba(46,11,12,.86); cursor:zoom-out}
+.lichtkader__sluit{display:block; cursor:zoom-out}
+.lichtkader img{display:block; width:auto; height:auto; max-width:min(92vw,760px); max-height:88vh; border-radius:var(--r-md); box-shadow:var(--shadow-lg)}
+
+/* De 'In de kijker'-kaart in de hero linkt naar de inschrijfpagina. Als link
+   heeft ze dezelfde kaartstijl nodig, plus een zichtbare affordance (pijl) en
+   een focusring die niet van de browserdefault afhangt. */
+.hero-card--link{display:block; text-decoration:none; color:inherit; transition:box-shadow .18s ease, transform .18s ease}
+.hero-card--link:hover{box-shadow:var(--shadow-md); transform:translateY(-2px)}
+.hero-card--link:focus-visible{outline:3px solid var(--oranje-200); outline-offset:3px}
+.hero-card b.hero-card__titel{display:flex; align-items:center; gap:.45rem}   /* .hero-card b zet display:block, dus deze selector moet specifieker */
+.hero-card__titel svg{width:15px; height:15px; flex:none; color:var(--oranje)}
+
+/* De adresregel is een inline <span> in een blok met een grote line-height:
+   de twee regelboxen komen daardoor 32 px uit elkaar te staan i.p.v. 18 px.
+   Als blok met eigen line-height klopt het ritme weer. */
+.hero-card--link > span{display:block; line-height:1.45}
+
+/* De teamfoto uit de oude site is 412 px breed: nooit groter tonen dan de bron. */
+.foto--team img{max-width:412px;height:auto}
+
+/* De schoolvakanties staan in een tabel per periode; op mobiel stapelt de
+   basis ze al, dit houdt de eerste kolom smal genoeg voor 'Herfstvakantie'. */
+.cal-rows__row dt{font-variant-numeric:tabular-nums}
+
+/* Hero (index.html): de welkomsttekst staat uit vier alinea's. De lead heeft zijn eigen
+   bovenmarge (22 px) en lichtere kleur; de drie vervolgalinea's nemen die over zodat het
+   blok als één tekst leest (15-12-2026, Johan). */
+.hero-copy .hero-tekst{margin-top:.95em; color:var(--bruin-80)}
+
+/* Vijf pijlers op index.html (15-12-2026, Johan). De basis-CSS rekent op drie pijlers
+   (3 kolommen, accenten oranje/geel/paars). Hier zes kolommen met dubbele breedte per
+   kaart: drie in de eerste rij, en de vierde en vijfde in kolom 2-3 en 4-5 zodat de
+   tweede rij in het midden staat. De vijfde kaart krijgt het gele accent (na oranje,
+   geel, paars, oranje). */
+.pillars{grid-template-columns:repeat(6,1fr)}
+.pillar{grid-column:span 2}
+.pillar:nth-child(4){grid-column:2 / span 2}
+.pillar:nth-child(5){grid-column:4 / span 2}
+.pillar:nth-child(5) .ico{background:#fdf1dc; color:#b06a00}
+.pillar:nth-child(5) .stripe{background:var(--geel)}
+@media (max-width:900px){
+  .pillars{grid-template-columns:1fr}
+  .pillar,.pillar:nth-child(4),.pillar:nth-child(5){grid-column:auto}
+}
+
+
+/* Contactkaarten op contact.html (15-12-2026, Johan): vijf kaarten — De school, Directie, Opvang,
+   CLB en Ouderraad. De basis-CSS zet drie kolommen; nu zes kolommen met dubbele breedte en de
+   vierde en vijfde in kolom 2-3 en 4-5, zodat de tweede rij gecentreerd staat. */
+.contact-cards--vijf{grid-template-columns:repeat(6,1fr)}
+.contact-cards--vijf .contact-card{grid-column:span 2}
+.contact-cards--vijf .contact-card:nth-child(4){grid-column:2 / span 2}
+.contact-cards--vijf .contact-card:nth-child(5){grid-column:4 / span 2}
+@media (max-width:860px){
+  .contact-cards--vijf{grid-template-columns:1fr}
+  .contact-cards--vijf .contact-card,
+  .contact-cards--vijf .contact-card:nth-child(4),
+  .contact-cards--vijf .contact-card:nth-child(5){grid-column:auto}
+}
+
+/* Foto's (15-12-2026, Johan, uit ~/brand/aura-scholen/fotos/sint-leonardus-bao-zoutleeuw).
+   De basis-.foto knipt op 4:3; staande en vierkante beelden krijgen hun eigen verhouding
+   zodat er niets belangrijks wegvalt. */
+.foto--staand{aspect-ratio:4/5}
+.foto--vierkant{aspect-ratio:1/1}
+
+/* Paginakop met foto op onze-school.html (15-12-2026, Johan): de decoratieve cirkel van
+   .page-head gaat uit, de tekst staat links en de foto rechts (patroon van De Bron). */
+.page-head--foto::after{display:none}
+.page-head--foto .wrap{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,520px);
+  gap:clamp(24px,4vw,56px); align-items:center}
+.page-head--foto .inner{max-width:62ch}
+.page-head__foto{margin:0; border-radius:var(--r-lg); overflow:hidden; box-shadow:var(--shadow-md)}
+.page-head__foto img{display:block; width:100%; height:auto}
+@media (max-width:860px){
+  .page-head--foto .wrap{grid-template-columns:1fr}
+  .page-head__foto{max-width:320px}
+}
+
+/* Fotoband met twee foto's (ICT en media): de basis-Fotoband heeft drie kolommen; met
+   twee beelden één brede rij, en onder 760 px onder elkaar. */
+.fotoband--twee{grid-template-columns:1fr 1fr}
+@media (max-width:760px){
+  .fotoband--twee{grid-template-columns:1fr}
+  .fotoband--twee img:first-child{grid-column:auto; aspect-ratio:4/3}
+}
+
+/* Voorblad-miniatuur in de kaart van het schoolreglement (15-12-2026, Johan): de eerste
+   pagina van de pdf (gerenderd met pypdfium2, 200 px breed) in plaats van het PDF-badge,
+   want het voorblad toont zelf dat het een pdf van 2026-2027 is. */
+.doc-preview{flex:none; width:64px; border-radius:4px; overflow:hidden; background:#fff;
+  border:1px solid var(--bruin-12); box-shadow:0 1px 4px rgba(46,11,12,.14)}
+.doc-preview img{display:block; width:100%; height:auto}
