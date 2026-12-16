@@ -17,15 +17,17 @@
 .hero-visual .foto{aspect-ratio:4/3}
 
 /* Uitnodiging van de leerlingenraad in de sectie Welkom: een miniatuur; een klik opent
-   het lichtkader met de volledige afbeelding, nog een klik (of Esc) sluit het en zet
-   je terug op de miniatuur. Zonder JavaScript werkt het ook, via :target. */
+   het lichtkader met de volledige afbeelding, nog een klik (of Esc) sluit het. Bij een
+   bezoek aan de startpagina opent het lichtkader vanzelf (class .is-open, gezet door het
+   script onderaan index.html); sluiten laat je op de homepage. Zonder JavaScript werkt
+   het ook, via :target. */
 .poster{margin:0; justify-self:center; align-self:center; width:100%; max-width:360px}
 .poster a{display:block; border-radius:var(--r-lg); overflow:hidden; box-shadow:var(--shadow-md); cursor:zoom-in; transition:transform .18s ease, box-shadow .18s ease}
 .poster a:hover{transform:translateY(-2px); box-shadow:var(--shadow-lg)}
 .poster a:focus-visible{outline:3px solid var(--oranje-200); outline-offset:3px}
 .poster img{display:block; width:100%; height:auto}
 .lichtkader{display:none}
-.lichtkader:target{display:grid; place-items:center; position:fixed; inset:0; z-index:1200; padding:clamp(16px,4vw,48px); background:rgba(46,11,12,.86); cursor:zoom-out}
+.lichtkader:target,.lichtkader.is-open{display:grid; place-items:center; position:fixed; inset:0; z-index:1200; padding:clamp(16px,4vw,48px); background:rgba(46,11,12,.86); cursor:zoom-out}
 .lichtkader__sluit{display:block; cursor:zoom-out}
 .lichtkader img{display:block; width:auto; height:auto; max-width:min(92vw,760px); max-height:88vh; border-radius:var(--r-md); box-shadow:var(--shadow-lg)}
 
@@ -113,9 +115,36 @@
   .fotoband--twee img:first-child{grid-column:auto; aspect-ratio:4/3}
 }
 
-/* Voorblad-miniatuur in de kaart van het schoolreglement (15-12-2026, Johan): de eerste
-   pagina van de pdf (gerenderd met pypdfium2, 200 px breed) in plaats van het PDF-badge,
-   want het voorblad toont zelf dat het een pdf van 2026-2027 is. */
+/* Foto's met vaste maat per sectie (16-12-2026, Johan: foto's op de live site uitgerekt).
+   De platformbuild stript inline style="..." én de modifiers foto--staand/foto--vierkant,
+   maar laat het sectie-id staan. Zelfde waarden als vroeger inline op de <figure>. */
+#pedagogisch-project figure.foto{max-width:640px; aspect-ratio:1/1; margin:clamp(24px,3vw,36px) auto 0}
+#zorg figure.foto{max-width:420px; aspect-ratio:4/5; margin:clamp(24px,3vw,36px) auto 0}
+#herstelbeleid figure.foto,
+#gezondheid figure.foto,
+#media figure.foto,
+#schooluren figure.foto,
+#openklasdag figure.foto{max-width:640px; margin:clamp(24px,3vw,36px) auto 0}
+#instapdata figure.foto{max-width:420px; aspect-ratio:2/3; margin:clamp(24px,3vw,36px) auto 0}
+#opvoedingsproject figure.foto{max-width:420px; aspect-ratio:4/5; margin:clamp(24px,3vw,36px) auto 0}
+
+/* Vijf contactkaarten op contact.html: de platformbuild laat de klasse contact-cards--vijf
+   vallen. Dezelfde regels gelden daarom ook voor een contact-cards-raster met vijf kaarten. */
+.contact-cards:has(> .contact-card:nth-child(5)){grid-template-columns:repeat(6,1fr)}
+.contact-cards:has(> .contact-card:nth-child(5)) .contact-card{grid-column:span 2}
+.contact-cards:has(> .contact-card:nth-child(5)) .contact-card:nth-child(4){grid-column:2 / span 2}
+.contact-cards:has(> .contact-card:nth-child(5)) .contact-card:nth-child(5){grid-column:4 / span 2}
+@media (max-width:860px){
+  .contact-cards:has(> .contact-card:nth-child(5)){grid-template-columns:1fr}
+  .contact-cards:has(> .contact-card:nth-child(5)) .contact-card,
+  .contact-cards:has(> .contact-card:nth-child(5)) .contact-card:nth-child(4),
+  .contact-cards:has(> .contact-card:nth-child(5)) .contact-card:nth-child(5){grid-column:auto}
+}
+
+/* Voorblad-miniatuur in de documentkaart: platform-proof kopie van de regels die in de
+   master in aura-base.css staan (16-12-2026). De platformbuild van de live site gebruikt
+   zijn eigen aura-base.css zonder .doc-preview en neemt alleen school.css over; zonder deze
+   kopie toont de miniatuur op 117 px i.p.v. 64 px. */
 .doc-preview{flex:none; width:64px; border-radius:4px; overflow:hidden; background:#fff;
   border:1px solid var(--bruin-12); box-shadow:0 1px 4px rgba(46,11,12,.14)}
 .doc-preview img{display:block; width:100%; height:auto}
