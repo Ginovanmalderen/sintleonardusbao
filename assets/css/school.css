@@ -118,7 +118,11 @@
 /* Foto's met vaste maat per sectie (16-12-2026, Johan: foto's op de live site uitgerekt).
    De platformbuild stript inline style="..." én de modifiers foto--staand/foto--vierkant,
    maar laat het sectie-id staan. Zelfde waarden als vroeger inline op de <figure>. */
-#pedagogisch-project figure.foto{max-width:640px; aspect-ratio:1/1; margin:clamp(24px,3vw,36px) auto 0}
+/* Pedagogisch project (17-12-2026, Johan): de platformbuild zet op deze figuur de klasse
+   foto--scheur (gescheurde onderrand). De foto moet onderaan een rechte rand hebben, dus
+   het masker uit — via het sectie-id, want de platformbuild herschrijft de figure-klassen. */
+#pedagogisch-project figure.foto{max-width:640px; aspect-ratio:1/1; margin:clamp(24px,3vw,36px) auto 0;
+  -webkit-mask-image:none; mask-image:none}
 #zorg figure.foto{max-width:420px; aspect-ratio:4/5; margin:clamp(24px,3vw,36px) auto 0}
 #herstelbeleid figure.foto,
 #gezondheid figure.foto,
