@@ -77,6 +77,146 @@
 <body>
 <a class="skip" href="#main">Naar de inhoud</a>
 
+<div class="splash" id="splash" role="dialog" aria-modal="true" aria-labelledby="splash-titel">
+  <button type="button" class="splash__dicht" data-splash-sluit aria-label="Splashpagina sluiten">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+  </button>
+  <div class="splash__grid">
+    <div class="splash__inhoud">
+      <div class="splash__kolom">
+        <a class="splash__logo" href="index.html" aria-label="Sint-Leonardus BaO – Zoutleeuw — naar de startpagina"><img src="assets/img/sint-leonardus-bao-zoutleeuw-kleur.svg" alt="Aura Scholen — SINT-LEONARDUS BaO – ZOUTLEEUW"></a>
+        <p class="eyebrow">Nieuw · Sint-Leonardus BaO – Zoutleeuw</p>
+        <h2 class="splash__titel" id="splash-titel" tabindex="-1">Welkom op onze nieuwe website</h2>
+        <p class="lead splash__lead">De site is helemaal vernieuwd: overzichtelijk, vlot op je telefoon en alles over onze school op één plek. Kijk gerust rond — dit vind je er.</p>
+        <nav class="splash__links" aria-label="Wat vind je op de site">
+          <a href="onze-school.html">
+            <span class="splash__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span>
+            <b>Onze school</b><small>Wie we zijn en hoe we werken</small>
+          </a>
+          <a href="praktisch.html">
+            <span class="splash__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <b>Praktisch</b><small>Schooluren, opvang en afspraken</small>
+          </a>
+          <a href="documenten.html">
+            <span class="splash__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></span>
+            <b>Documenten</b><small>Brochures, reglement en formulieren</small>
+          </a>
+          <a href="contact.html">
+            <span class="splash__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>
+            <b>Contact</b><small>Adres, telefoon, e-mail en ligging</small>
+          </a>
+          <a href="inschrijven.html">
+            <span class="splash__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/></svg></span>
+            <b>Inschrijven</b><small>Aanmelden, instapdata en een afspraak</small>
+          </a>
+        </nav>
+        <div class="btn-row">
+          <a class="btn btn--primair" href="index.html" data-splash-sluit>Naar de website <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn--secundair" href="inschrijven.html">Inschrijven</a>
+        </div>
+        <p class="splash__voet">Stationsstraat 16, 3440 Zoutleeuw · <a class="nu" href="tel:+3211782088">011 78 20 88</a> · Een school van Aura Scholen</p>
+      </div>
+    </div>
+    <figure class="splash__beeld">
+      <img src="assets/img/welkom-044.webp" width="1400" height="933" alt="Kinderen zitten aan houten schooltafels vol rekenmateriaal en werkbladen in een licht klaslokaal; vooraan kijkt een meisje in een gestreepte trui lachend naar de camera">
+      <figcaption class="splash__kaart"><span class="slogan"><span>Straal.</span> <span>Leer.</span> <span>Leef.</span></span></figcaption>
+    </figure>
+  </div>
+</div>
+<style data-beheer="splash">
+.splash{position:fixed; inset:0; z-index:300; display:none; background:var(--warmwit,#fdf8f3); color:var(--bruin,#2e0b0c); overflow-y:auto; overscroll-behavior:contain; font-size:1rem; line-height:1.5}
+html.splash-open .splash{display:block}
+html.splash-open, html.splash-open body{overflow:hidden}
+@media (prefers-reduced-motion:no-preference){html.splash-open .splash{animation:splash-in .35s ease both}}
+@keyframes splash-in{from{opacity:0} to{opacity:1}}
+.splash__grid{display:grid; grid-template-columns:52fr 48fr; min-height:100vh; min-height:100dvh}
+.splash__grid--een{grid-template-columns:1fr}
+.splash__inhoud{display:flex; flex-direction:column; justify-content:center; padding:clamp(28px, 4vw, 56px)}
+.splash__kolom{width:100%; max-width:640px; margin-inline:auto}
+.splash__logo{display:inline-block}
+.splash__logo img{height:clamp(56px, 5vw, 72px); width:auto; max-width:100%}
+.splash .eyebrow{margin-top:clamp(14px, 2vh, 22px)}
+.splash__titel{margin-top:10px; max-width:13ch; font-size:clamp(2.1rem, 4vw, 3.5rem); line-height:1.07; letter-spacing:-.02em; color:var(--bruin,#2e0b0c); text-wrap:balance}
+.splash__titel:focus{outline:none}
+.splash__lead{margin-top:14px; max-width:46ch; font-size:clamp(1rem, 1.2vw, 1.1rem); line-height:1.6}
+.splash__links{display:grid; grid-template-columns:1fr 1fr; gap:6px 10px; margin-top:clamp(16px, 2.6vh, 26px)}
+.splash__links a{display:grid; grid-template-columns:44px 1fr; align-items:center; gap:0 14px; padding:8px 10px; border:1px solid transparent; border-radius:var(--r-md,10px); color:inherit; text-decoration:none; transition:background-color .18s ease, border-color .18s ease}
+.splash__links a:hover{background:#fff; border-color:var(--oranje-200,#ffc499)}
+.splash__ico{grid-row:1 / span 2; width:44px; height:44px; display:grid; place-items:center; border-radius:8px; background:var(--oranje-50,#fff3ea); color:var(--oranje-600,#c45200)}
+.splash__ico svg{width:24px; height:24px}
+.splash__links b{align-self:end; font-size:.98rem; font-weight:700; line-height:1.25}
+.splash__links small{align-self:start; font-size:.8rem; line-height:1.35; color:var(--bruin-60,#82615f)}
+.splash .btn-row{margin-top:clamp(16px, 2.6vh, 26px)}
+.splash__voet{margin-top:clamp(14px, 2.4vh, 22px); font-size:.82rem; line-height:1.5; color:var(--bruin-60,#82615f)}
+.splash__beeld{position:relative; margin:0; min-height:100%}
+.splash__beeld > img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 30%}
+.splash__kaart{position:absolute; left:clamp(16px, 2.4vw, 32px); bottom:clamp(16px, 2.4vw, 32px); padding:14px 20px; background:#fff; border-radius:var(--r-md,10px); box-shadow:var(--shadow-md,0 8px 24px rgba(46,11,12,.12)); font-size:1.05rem; font-weight:700; letter-spacing:.02em; text-transform:uppercase; line-height:1.3}
+.splash__dicht{position:fixed; top:clamp(12px, 2vw, 24px); right:clamp(12px, 2vw, 24px); z-index:2; width:44px; height:44px; padding:0; display:grid; place-items:center; background:#fff; border:1px solid var(--bruin-12,#e6dcd6); border-radius:var(--r-md,10px); color:var(--bruin,#2e0b0c); cursor:pointer; transition:box-shadow .18s ease, border-color .18s ease}
+.splash__dicht:hover{border-color:var(--bruin,#2e0b0c); box-shadow:var(--shadow-sm,0 2px 8px rgba(46,11,12,.1))}
+.splash__dicht svg{width:22px; height:22px}
+@media (max-width:900px){
+  .splash__grid{grid-template-columns:1fr; min-height:0}
+  .splash__beeld{order:-1; min-height:0; width:100%; aspect-ratio:16/9; max-height:260px}
+  .splash__inhoud{justify-content:flex-start}
+  .splash__links{grid-template-columns:1fr; gap:4px; margin-top:20px}
+  .splash__links a{padding:6px 8px}
+  .splash__titel{max-width:none}
+  .splash__kaart{padding:10px 14px; font-size:.95rem}
+}
+</style>
+<script data-beheer="splash">
+/* Splash "nieuwe website" (websitebeheer): een keer per bezoek (sessionStorage, geen cookies).
+   Zonder #splash (bv. id="splash-uit") gebeurt er niets. */
+(function () {
+  var splash = document.getElementById('splash');
+  if (!splash || window.auraSplashBeheer) return;
+  window.auraSplashBeheer = true;
+  var KEY = "aura-splash-sint-leonardus-bao-zoutleeuw";
+  var root = document.documentElement;
+  var titel = document.getElementById('splash-titel');
+  var gezien = function () { try { return !!window.sessionStorage.getItem(KEY); } catch (e) { return false; } };
+  var onthoud = function () { try { window.sessionStorage.setItem(KEY, '1'); } catch (e) { /* privemodus */ } };
+  var isOpen = function () { return root.classList.contains('splash-open'); };
+  var sluit = function () {
+    onthoud();
+    root.classList.remove('splash-open');
+    var h1 = document.querySelector('main h1');
+    if (h1) { if (!h1.hasAttribute('tabindex')) h1.setAttribute('tabindex', '-1'); h1.focus(); }
+  };
+  var zelfdePagina = function (a) {
+    var kaal = function (p) { return p.replace(/index\.html$/, ''); };
+    return a.origin === window.location.origin && kaal(a.pathname) === kaal(window.location.pathname);
+  };
+  if (gezien()) return;
+  root.classList.add('splash-open');
+  if (titel) titel.focus();
+  splash.addEventListener('click', function (e) {
+    var sluiter = e.target.closest('[data-splash-sluit]');
+    var link = e.target.closest('a');
+    if (sluiter) {
+      if (link && !zelfdePagina(link)) { onthoud(); return; }
+      e.preventDefault();
+      sluit();
+    } else if (link) {
+      onthoud();
+    }
+  });
+  document.addEventListener('keydown', function (e) {
+    if (!isOpen()) return;
+    if (e.key === 'Escape') { sluit(); return; }
+    if (e.key !== 'Tab') return;
+    var focusbaar = splash.querySelectorAll('a[href], button:not([disabled])');
+    if (!focusbaar.length) return;
+    var eerste = focusbaar[0];
+    var laatste = focusbaar[focusbaar.length - 1];
+    if (!splash.contains(document.activeElement)) { e.preventDefault(); eerste.focus(); }
+    else if (e.shiftKey && (document.activeElement === eerste || document.activeElement === titel)) { e.preventDefault(); laatste.focus(); }
+    else if (!e.shiftKey && document.activeElement === laatste) { e.preventDefault(); eerste.focus(); }
+  });
+})();
+</script>
+
+
 <div class="topbar">
   <div class="wrap">
     <div class="topbar-left">
