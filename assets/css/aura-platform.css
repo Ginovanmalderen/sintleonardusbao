@@ -1,0 +1,101 @@
+/* ==========================================================================
+   AURA SCHOLEN — aanvullingen voor het websiteplatform
+   Laadt na aura-base.css en vóór school.css.
+   Hier staan regels die vroeger in de school.css van één site zaten, maar die het
+   platform nu voor elke school kan genereren, plus een paar platformhulpklassen.
+   aura-base.css zelf blijft ongewijzigd het designsysteem.
+   ========================================================================== */
+
+/* Ruimte boven de "lees meer"-link en de noot onder een blok (vervangt inline styles) */
+.blok-meer{margin-top:1.4rem}
+.blok-noot{margin-top:1.2rem}
+
+/* Inleiding zonder .lead in de sectiekop: zelfde afstand als bij .lead */
+.section-head > p:not(.eyebrow):not(.lead){margin-top:14px}
+
+/* Logo ontbreekt nog: schoolnaam als tekst in de header en de footer */
+.brand-tekst{font-weight:800; font-size:clamp(1.05rem, 1.6vw, 1.3rem); line-height:1.2; letter-spacing:-.01em; max-width:22ch}
+.footer-naam{color:#fff; font-weight:800; font-size:1.15rem; margin-bottom:12px}
+
+/* Footerkaarten: tweede alinea (bv. secretariaat) iets los van de eerste */
+.footer-seat p + p{margin-top:.7rem}
+
+/* ---------- Menskaarten: e-mail en groepsfoto (was school.css van OLV Tienen) ---------- */
+.persoon-mail{display:block;margin:.2rem .85rem .9rem;font-size:.8rem;font-weight:600;color:var(--bruin-60);text-decoration:underline;text-underline-offset:2px;word-break:normal;overflow-wrap:break-word}
+.persoon figcaption .persoon-mail{margin:.35rem 0 0}
+.persoon-mail:hover{color:var(--oranje-600)}
+.persoon-leeg{display:grid;place-items:center;width:100%;aspect-ratio:4/5;background:var(--warmwit);color:var(--bruin-12)}
+.persoon-leeg svg{width:42%;height:auto}
+.team-band{margin:0 0 clamp(28px,4vw,44px);border-radius:var(--r-lg);overflow:hidden;background:var(--oranje-50)}
+.team-band img{display:block;width:100%;height:auto}
+.team-band figcaption{padding:.8rem 1rem;font-size:.86rem;color:var(--bruin-60);font-weight:600}
+
+/* ---------- Meer tekst onder de inleiding van de hero (was school.css van Sint-Leonardus) ---------- */
+.hero-copy .hero-tekst{margin-top:.95em; color:var(--bruin-80)}
+
+/* ---------- Paginakop met foto (was school.css van Sint-Leonardus) ---------- */
+.page-head--foto::after{display:none}
+.page-head--foto .wrap{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,520px); gap:clamp(24px,4vw,56px); align-items:center}
+.page-head--foto .inner{max-width:62ch}
+.page-head__foto{margin:0; border-radius:var(--r-lg); overflow:hidden; box-shadow:var(--shadow-md)}
+.page-head__foto img{display:block; width:100%; height:auto}
+@media (max-width:860px){
+  .page-head--foto .wrap{grid-template-columns:1fr}
+  .page-head__foto{max-width:320px}
+}
+
+/* ---------- Hero-kaart als link (was school.css van Stap voor Stap) ---------- */
+.hero-card--link{display:block; text-decoration:none; color:inherit; transition:box-shadow .18s ease, transform .18s ease}
+.hero-card--link:hover{box-shadow:var(--shadow-lg); transform:translateY(-2px)}
+.hero-card--link:focus-visible{outline:3px solid var(--oranje-200); outline-offset:3px}
+.hero-card__body{display:block; margin-top:.35rem}
+.hero-card b.hero-card__titel{display:flex; align-items:center; gap:.45rem}
+.hero-card__titel svg{width:15px; height:15px; flex:none; color:var(--oranje)}
+.hero-card--link > span{display:block; line-height:1.45}
+
+/* ---------- Fotoband met bijschriften ---------- */
+.fotoband__fig{margin:0; min-width:0}
+.fotoband__fig figcaption{margin-top:.6rem; font-size:.88rem; color:var(--bruin-60)}
+.fotoband--bijschrift .fotoband__fig img{aspect-ratio:4/3}
+.fotoband--bijschrift .fotoband__fig:first-child img{aspect-ratio:4/3.15}
+@media (max-width:760px){
+  .fotoband--bijschrift .fotoband__fig:first-child{grid-column:1/-1}
+  .fotoband--bijschrift .fotoband__fig:first-child img{aspect-ratio:16/9}
+}
+
+/* ---------- 404 ---------- */
+.nf-pagina .btn-row{margin-top:0}
+
+/* ---------- Ritme tussen componenten ----------
+   De oude sites regelden de ruimte tussen twee onderdelen in één sectie met inline
+   style="margin-top:…", telkens net anders. Het platform doet het overal hetzelfde. */
+.section > .wrap > :not(.section-head) + :not(.cal-noot, .btn-row, .blok-meer, .blok-noot, .map-foot, .muted){margin-top:clamp(28px,4vw,44px)}
+.section > .wrap > .kop-tussen + :not(.kop-tussen){margin-top:0}
+.section > .wrap > .prose,.tabpanel > .prose{max-width:76ch}
+.section > .wrap > p:not([class]){max-width:76ch}
+.section > .wrap > p:not([class]) + p:not([class]){margin-top:1.05em}
+.section > .wrap > :is(.cards,.info-grid,.docs,.facts,.steps,.team,.personen,.cal-rows,.cal,.acc,.contact-cards,.fotoband,.quick,.timeline,.uren,.table-wrap,.split,.contact-grid,.cta,.info) + .muted{margin-top:1.2rem}
+
+/* Tussenkop in een sectie (h2/h3/klein label boven een groep kaarten of personen) */
+.kop-tussen{margin:clamp(28px,4vw,40px) 0 1rem}
+.section > .wrap > .kop-tussen:first-child,.section-head + .kop-tussen{margin-top:0}
+h3.h3.kop-tussen{font-size:1.3rem}
+
+/* Kolommen: een kolom met meer dan één onderdeel; rasters worden er één kolom breed */
+.kolom{min-width:0}
+.kolom > * + *:not(.map-foot, .btn-row){margin-top:clamp(16px,2vw,24px)}
+.split > :is(.docs,.cards,.info-grid,.contact-cards,.team,.facts),
+.kolom > :is(.docs,.cards,.info-grid,.contact-cards,.team,.facts),
+.contact-grid > :is(.docs,.cards,.info-grid,.contact-cards,.team,.facts){grid-template-columns:1fr}
+.split > .docs,.kolom > .docs:first-child,.split > .cards,.kolom > .cards:first-child{margin-top:0}
+
+/* Figuur zonder fotokader (vrij beeld met bijschrift eronder) */
+.figuur-vrij{margin:0}
+.figuur-vrij img{width:100%;height:auto;border-radius:var(--r-md)}
+.figuur-vrij figcaption{margin-top:.6rem;font-size:.88rem;color:var(--bruin-60)}
+
+/* Knoppen onderaan een infokader */
+.info .btn-row{margin-top:16px;gap:10px}
+
+/* Kaart zonder grid-wrapper (losse kaart in een sectie) */
+.section > .wrap > .card{max-width:76ch}

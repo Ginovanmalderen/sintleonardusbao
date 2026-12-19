@@ -16,21 +16,6 @@
    3:2 is en anders een kwart van haar breedte verliest. */
 .hero-visual .foto{aspect-ratio:4/3}
 
-/* Uitnodiging van de leerlingenraad in de sectie Welkom: een miniatuur; een klik opent
-   het lichtkader met de volledige afbeelding, nog een klik (of Esc) sluit het. Bij een
-   bezoek aan de startpagina opent het lichtkader vanzelf (class .is-open, gezet door het
-   script onderaan index.html); sluiten laat je op de homepage. Zonder JavaScript werkt
-   het ook, via :target. */
-.poster{margin:0; justify-self:center; align-self:center; width:100%; max-width:360px}
-.poster a{display:block; border-radius:var(--r-lg); overflow:hidden; box-shadow:var(--shadow-md); cursor:zoom-in; transition:transform .18s ease, box-shadow .18s ease}
-.poster a:hover{transform:translateY(-2px); box-shadow:var(--shadow-lg)}
-.poster a:focus-visible{outline:3px solid var(--oranje-200); outline-offset:3px}
-.poster img{display:block; width:100%; height:auto}
-.lichtkader{display:none}
-.lichtkader:target,.lichtkader.is-open{display:grid; place-items:center; position:fixed; inset:0; z-index:1200; padding:clamp(16px,4vw,48px); background:rgba(46,11,12,.86); cursor:zoom-out}
-.lichtkader__sluit{display:block; cursor:zoom-out}
-.lichtkader img{display:block; width:auto; height:auto; max-width:min(92vw,760px); max-height:88vh; border-radius:var(--r-md); box-shadow:var(--shadow-lg)}
-
 /* De 'In de kijker'-kaart in de hero linkt naar de inschrijfpagina. Als link
    heeft ze dezelfde kaartstijl nodig, plus een zichtbare affordance (pijl) en
    een focusring die niet van de browserdefault afhangt. */
