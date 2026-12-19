@@ -12,10 +12,9 @@
 <link rel="icon" href="assets/img/favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preload" href="assets/fonts/opensans-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/aura-base.css?v=20261216c">
-<link rel="stylesheet" href="assets/css/school.css?v=20261219a">
-<script>document.documentElement.classList.add('js');</script>
-<!-- seo:begin - gegenereerd door seo.py, niet handmatig aanpassen -->
+<link rel="stylesheet" href="assets/css/aura-base.css">
+<link rel="stylesheet" href="assets/css/aura-platform.css">
+<link rel="stylesheet" href="assets/css/school.css">
 <link rel="canonical" href="https://sintleonardusbao.aurascholen.be/praktisch.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="nl_BE">
@@ -30,6 +29,33 @@
  "@context": "https://schema.org",
  "@graph": [
   {
+   "@type": "School",
+   "@id": "https://sintleonardusbao.aurascholen.be/#school",
+   "name": "Sint-Leonardus BaO – Zoutleeuw",
+   "alternateName": "SINT-LEONARDUS BaO – ZOUTLEEUW",
+   "url": "https://sintleonardusbao.aurascholen.be/",
+   "description": "Vrije Basisschool Sint-Leonardus in Zoutleeuw: kleuter- en lager onderwijs, opvang De Leeuwtjes, instapdata en inschrijven. Een school van Aura Scholen.",
+   "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Stationsstraat 16",
+    "postalCode": "3440",
+    "addressLocality": "Zoutleeuw",
+    "addressCountry": "BE"
+   },
+   "parentOrganization": {
+    "@type": "Organization",
+    "name": "Aura Scholen vzw",
+    "url": "https://aurascholen.be"
+   },
+   "sameAs": [
+    "https://aurascholen.be"
+   ],
+   "telephone": "+32 11 78 20 88",
+   "email": "directie.sintleonardusBaO@aurascholen.be",
+   "image": "https://sintleonardusbao.aurascholen.be/assets/img/og-beeld.jpg",
+   "logo": "https://sintleonardusbao.aurascholen.be/assets/img/sint-leonardus-bao-zoutleeuw-kleur.svg"
+  },
+  {
    "@type": "WebPage",
    "@id": "https://sintleonardusbao.aurascholen.be/praktisch.html#webpage",
    "url": "https://sintleonardusbao.aurascholen.be/praktisch.html",
@@ -38,31 +64,14 @@
    "inLanguage": "nl-BE",
    "isPartOf": {
     "@type": "WebSite",
-    "name": "sint-leonardus",
+    "name": "Sint-Leonardus BaO – Zoutleeuw",
     "url": "https://sintleonardusbao.aurascholen.be/"
    }
-  },
-  {
-   "@type": "BreadcrumbList",
-   "itemListElement": [
-    {
-     "@type": "ListItem",
-     "position": 1,
-     "name": "Welkom",
-     "item": "https://sintleonardusbao.aurascholen.be/"
-    },
-    {
-     "@type": "ListItem",
-     "position": 2,
-     "name": "Praktisch",
-     "item": "https://sintleonardusbao.aurascholen.be/praktisch.html"
-    }
-   ]
   }
  ]
 }
 </script>
-<!-- seo:eind -->
+<script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
 <a class="skip" href="#main">Naar de inhoud</a>
@@ -72,7 +81,7 @@
     <div class="topbar-left">
       <a href="tel:+3211782088" class="nu">011 78 20 88</a>
       <span class="topbar-sep" aria-hidden="true">·</span>
-      <a href="mailto:directie.sintleonardusBaO@aurascholen.be" class="nu">directie.<wbr>sintleonardusBaO<wbr>@aurascholen.be</a>
+      <a href="mailto:directie.sintleonardusBaO@aurascholen.be" class="nu">directie.sintleonardusBaO@aurascholen.be</a>
     </div>
     <p class="topbar-right"><span class="status-dot" aria-hidden="true"></span> Inschrijven voor 2027-2028? Aanmelden kan vanaf 23 februari 2027</p>
   </div>
@@ -104,7 +113,7 @@
         <nav class="kruimel" aria-label="Kruimelpad">
           <ol>
             <li><a href="index.html">Welkom</a></li>
-            <li><span>Praktisch</span></li>
+            <li><span aria-current="page">Praktisch</span></li>
           </ol>
         </nav>
         <h1 id="pagina-titel">Praktisch</h1>
@@ -113,62 +122,56 @@
     </div>
   </section>
 
-  <section class="section section--wit" id="schooluren" aria-labelledby="uren-titel">
+  <section class="section section--wit" id="schooluren" aria-labelledby="schooluren-titel">
     <div class="wrap">
       <div class="section-head">
         <span class="eyebrow">Schooluren</span>
-        <h2 class="h2" id="uren-titel">Hoe ziet een schooldag eruit?</h2>
+        <h2 class="h2" id="schooluren-titel">Hoe ziet een schooldag eruit?</h2>
         <p class="lead">De lessen beginnen om 8.35 uur en eindigen om 15.15 uur. Op woensdag is de school uit om 12.10 uur. De speeltijden van de kleuters en de lagere graad lopen anders dan die van de hoogste graad: zo hebben de kinderen meer ruimte om vrij te bewegen en te spelen.</p>
       </div>
       <div class="split">
         <div class="cal-rows">
-          <div class="cal-rows__group">
-            <h3>Kleuterschool</h3>
-            <dl>
+        <div class="cal-rows__group">
+          <h3>Kleuterschool</h3>
+          <dl>
             <div class="cal-rows__row"><dt>8.35</dt><dd>Start van de dag</dd></div>
             <div class="cal-rows__row"><dt>10.15 – 10.30</dt><dd>Speeltijd</dd></div>
             <div class="cal-rows__row"><dt>12.10 – 12.40</dt><dd>Eten in de refter</dd></div>
             <div class="cal-rows__row"><dt>12.40 – 13.10</dt><dd>Middagspeeltijd</dd></div>
             <div class="cal-rows__row"><dt>14.00 – 14.25</dt><dd>Speeltijd</dd></div>
             <div class="cal-rows__row"><dt>15.15</dt><dd>Einde van de dag</dd></div>
-
-            </dl>
-          </div>
+          </dl>
         </div>
+      </div>
         <div class="cal-rows">
-          <div class="cal-rows__group">
-            <h3>Lagere school — 1ste tot 3de leerjaar</h3>
-            <dl>
+        <div class="cal-rows__group">
+          <h3>Lagere school — 1ste tot 3de leerjaar</h3>
+          <dl>
             <div class="cal-rows__row"><dt>8.35</dt><dd>Start van de dag</dd></div>
             <div class="cal-rows__row"><dt>10.15 – 10.30</dt><dd>Speeltijd</dd></div>
             <div class="cal-rows__row"><dt>12.10 – 12.40</dt><dd>Eten in de refter</dd></div>
             <div class="cal-rows__row"><dt>12.40 – 13.10</dt><dd>Middagspeeltijd</dd></div>
             <div class="cal-rows__row"><dt>14.00 – 14.25</dt><dd>Speeltijd</dd></div>
             <div class="cal-rows__row"><dt>15.15</dt><dd>Einde van de dag</dd></div>
-
-            </dl>
-          </div>
-          <div class="cal-rows__group">
-            <h3>Lagere school — 4de tot 6de leerjaar</h3>
-            <dl>
+          </dl>
+        </div>
+        <div class="cal-rows__group">
+          <h3>Lagere school — 4de tot 6de leerjaar</h3>
+          <dl>
             <div class="cal-rows__row"><dt>8.35</dt><dd>Start van de dag</dd></div>
             <div class="cal-rows__row"><dt>10.40 – 10.55</dt><dd>Speeltijd</dd></div>
             <div class="cal-rows__row"><dt>12.10 – 12.40</dt><dd>Middagspeeltijd</dd></div>
             <div class="cal-rows__row"><dt>12.40 – 13.10</dt><dd>Eten in de refter</dd></div>
             <div class="cal-rows__row"><dt>14.25 – 14.50</dt><dd>Speeltijd</dd></div>
             <div class="cal-rows__row"><dt>15.15</dt><dd>Einde van de dag</dd></div>
-
-            </dl>
-          </div>
+          </dl>
         </div>
       </div>
-      <p class="cal-noot">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg>
-        <span>De middagpauze van de hoogste graad loopt omgekeerd aan die van de lagere graad: het vierde, vijfde en zesde leerjaar spelen eerst en eten daarna. De kleuters spelen op een eigen speelplaats, gescheiden van de lagere school.</span>
-      </p>
+      </div>
+      <p class="cal-noot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 8h.01M11 12h1v4h1"/></svg><span>De middagpauze van de hoogste graad loopt omgekeerd aan die van de lagere graad: het vierde, vijfde en zesde leerjaar spelen eerst en eten daarna. De kleuters spelen op een eigen speelplaats, gescheiden van de lagere school.</span></p>
       <figure class="foto">
-        <img src="assets/img/schooluren-270.webp" alt="Het betegelde schoolplein met turquoise palen van de overkapping, jonge bomen in plantenbakken en de bakstenen gevel van de school" width="1400" height="1037" loading="lazy">
-      </figure>
+          <img src="assets/img/schooluren-270.webp" alt="Het betegelde schoolplein met turquoise palen van de overkapping, jonge bomen in plantenbakken en de bakstenen gevel van de school" width="1400" height="1037" loading="lazy">
+        </figure>
     </div>
   </section>
 
@@ -181,113 +184,66 @@
       </div>
       <div class="info-grid">
         <div class="info info--icon">
-          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg></span>
           <div>
             <h3>Kinderclub De Leeuwtjes</h3>
-            <p>Prins Leopoldplaats 3 bus 2, 3440 Zoutleeuw<br>
-              <a href="tel:+3211949080" class="nu">011 94 90 80</a><br>
-              <a href="mailto:bkozoutleeuw@zoutleeuw.be" class="nu">bkozoutleeuw<wbr>@zoutleeuw.be</a></p>
+            <p>Prins Leopoldplaats 3 bus 2, 3440 Zoutleeuw<br> <a class="nu" href="tel:+3211949080">011 94 90 80</a><br> <a class="nu" href="mailto:bkozoutleeuw@zoutleeuw.be">bkozoutleeuw<wbr>@zoutleeuw.be</a></p>
           </div>
         </div>
         <div class="info info--icon">
-          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg></span>
+          <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3 2"/></svg></span>
           <div>
             <h3>Openingsuren</h3>
-            <p>Tijdens de schooldagen van 6.30 tot 18.30 uur.<br>
-              Op studiedagen is de opvang open: geef wel een seintje bij aanwezigheid.</p>
+            <p>Tijdens de schooldagen van 6.30 tot 18.30 uur.<br> Op studiedagen is de opvang open: geef wel een seintje bij aanwezigheid.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section section--wit" id="brengen" aria-labelledby="brengen-titel">
+  <section class="section section--wit" id="brengen" aria-labelledby="toezicht-voor-en-na-titel">
     <div class="wrap">
       <div class="split">
         <div class="prose">
           <p class="eyebrow">Brengen en halen</p>
-          <h2 class="h2" id="brengen-titel">Toezicht voor en na de lessen</h2>
-          <h3>Voor school</h3>
-          <p>
-            De schoolpoorten zijn open vanaf 8.10 uur; vanaf dan is er ook toezicht. De school draagt
-            geen verantwoordelijkheid vóór de officiële openingsuren.
-          </p>
-          <p>
-            Ouders brengen de kleuters tot bij de leerkracht aan de groene ingangspoort van de
-            kleuterspeelplaats. Ga niet mee naar het klasje of de gang, blijf niet op de speelplaats
-            staan en maak het afscheid kort — dat maakt het kind zekerder en het toezicht
-            gemakkelijker. De leerlingen van de lagere school begeleid je tot aan de witte lijn.
-          </p>
-          <p>
-            Fietsers stappen af aan de poort en brengen hun fiets naar de fietsenstalling. Als ouders
-            geven we het goede voorbeeld aan de weggebruikers van morgen.
-          </p>
+          <h2 class="h2" id="toezicht-voor-en-na-titel">Toezicht voor en na de lessen</h2>
+          <h3>Voor school</h3><p>De schoolpoorten zijn open vanaf 8.10 uur; vanaf dan is er ook toezicht. De school draagt geen verantwoordelijkheid vóór de officiële openingsuren.</p><p>Ouders brengen de kleuters tot bij de leerkracht aan de groene ingangspoort van de kleuterspeelplaats. Ga niet mee naar het klasje of de gang, blijf niet op de speelplaats staan en maak het afscheid kort — dat maakt het kind zekerder en het toezicht gemakkelijker. De leerlingen van de lagere school begeleid je tot aan de witte lijn.</p><p>Fietsers stappen af aan de poort en brengen hun fiets naar de fietsenstalling. Als ouders geven we het goede voorbeeld aan de weggebruikers van morgen.</p>
         </div>
         <div class="prose">
-          <h2 class="visually-hidden">Na school</h2>
-          <h3>Na school</h3>
-          <p>
-            Ouders wachten aan de schoolpoort en betreden het schoolterrein pas na het belsignaal.
-            De kleuters worden opgehaald aan de deur van de kleuterrefter, de leerlingen van de
-            lagere school op de speelplaats bij de leerkracht.
-          </p>
-          <p>
-            Kinderen die vijftien minuten na de officiële sluitingsuren nog op school zijn, gaan
-            automatisch mee naar de opvang. Kinderen die mee naar de opvang gaan, worden niet uit de
-            rij gehaald — wacht hen daar op.
-          </p>
-          <p>
-            Zonder schriftelijke of telefonische toestemming van jou mag je kind niet met iemand
-            anders mee naar huis. Geef zo'n wijziging altijd op voorhand door via mail of via het
-            heen-en-weerboekje.
-          </p>
+          <h2 class="h2" id="na-school-titel">Na school</h2>
+          <h3>Na school</h3><p>Ouders wachten aan de schoolpoort en betreden het schoolterrein pas na het belsignaal. De kleuters worden opgehaald aan de deur van de kleuterrefter, de leerlingen van de lagere school op de speelplaats bij de leerkracht.</p><p>Kinderen die vijftien minuten na de officiële sluitingsuren nog op school zijn, gaan automatisch mee naar de opvang. Kinderen die mee naar de opvang gaan, worden niet uit de rij gehaald — wacht hen daar op.</p><p>Zonder schriftelijke of telefonische toestemming van jou mag je kind niet met iemand anders mee naar huis. Geef zo'n wijziging altijd op voorhand door via mail of via het heen-en-weerboekje.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section section--warm section--torn" id="afwezigheid" aria-labelledby="afwezig-titel">
+  <section class="section section--warm section--torn" id="afwezigheid" aria-labelledby="je-kind-is-ziek-titel">
     <div class="wrap">
       <div class="split">
         <div class="prose">
           <p class="eyebrow">Ziekte en afwezigheid</p>
-          <h2 class="h2" id="afwezig-titel">Je kind is ziek of kan niet komen</h2>
-          <p>
-            Verwittig de school zo vlug mogelijk per mail bij de klasleerkracht. Haal je je kind
-            vroeger af, dan onderteken je daarvoor het nodige formulier.
-          </p>
-          <p>
-            Van zodra je kind één of meer opeenvolgende kalenderdagen afwezig is (tot maximaal drie
-            dagen), bezorg je een ingevuld roos briefje of een briefje van de dokter. Die roze
-            kaarten kan je maximaal vier keer per schooljaar gebruiken. Voor elke afwezigheid langer
-            dan drie kalenderdagen is steeds een attest van de dokter nodig.
-          </p>
-          <p>
-            Voor leerplichtige kleuters (vanaf vijf jaar) gelden dezelfde afspraken. Jongere kleuters
-            hebben nog geen schoolplicht, maar we zijn je dankbaar als je ons informeert.
-          </p>
+          <h2 class="h2" id="je-kind-is-ziek-titel">Je kind is ziek of kan niet komen</h2>
+          <p>Verwittig de school zo vlug mogelijk per mail bij de klasleerkracht. Haal je je kind vroeger af, dan onderteken je daarvoor het nodige formulier.</p><p>Van zodra je kind één of meer opeenvolgende kalenderdagen afwezig is (tot maximaal drie dagen), bezorg je een ingevuld roos briefje of een briefje van de dokter. Die roze kaarten kan je maximaal vier keer per schooljaar gebruiken. Voor elke afwezigheid langer dan drie kalenderdagen is steeds een attest van de dokter nodig.</p><p>Voor leerplichtige kleuters (vanaf vijf jaar) gelden dezelfde afspraken. Jongere kleuters hebben nog geen schoolplicht, maar we zijn je dankbaar als je ons informeert.</p>
         </div>
-        <div>
-          <div class="info">
-            <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.3 7.6L3 21l1.9-5.7A8.5 8.5 0 1 1 21 11.5Z"/></svg> Afwezigheid doorgeven</h3>
-            <p>Mail je klasleerkracht of bel het secretariaat op <a href="tel:+3211782088" class="nu">011 78 20 88</a>.</p>
-          </div>
+        <div class="info">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-12.3 7.6L3 21l1.9-5.7A8.5 8.5 0 1 1 21 11.5Z"/></svg> Afwezigheid doorgeven</h3>
+          <p>Mail je klasleerkracht of bel het secretariaat op <a class="nu" href="tel:+3211782088">011 78 20 88</a>.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section section--wit" id="vakanties" aria-labelledby="vakantie-titel">
+  <section class="section section--wit" id="vakanties" aria-labelledby="vakanties-titel">
     <div class="wrap">
       <div class="section-head">
         <span class="eyebrow">Vakanties en vrije dagen</span>
-        <h2 class="h2" id="vakantie-titel">Schooljaar 2026-2027</h2>
+        <h2 class="h2" id="vakanties-titel">Schooljaar 2026-2027</h2>
       </div>
       <div class="split">
         <div class="cal-rows">
-          <div class="cal-rows__group">
-            <h3>Vakanties</h3>
-            <dl>
+        <div class="cal-rows__group">
+          <h3>Vakanties</h3>
+          <dl>
             <div class="cal-rows__row"><dt>1 september 2026</dt><dd>Start van het schooljaar</dd></div>
             <div class="cal-rows__row cal-rows__row--vrij"><dt>21 oktober 2026</dt><dd>Pedagogische studiedag</dd></div>
             <div class="cal-rows__row cal-rows__row--vrij"><dt>2 – 6 november 2026</dt><dd>Herfstvakantie</dd></div>
@@ -301,18 +257,12 @@
             <div class="cal-rows__row cal-rows__row--vrij"><dt>7 mei 2027</dt><dd>Brugdag</dd></div>
             <div class="cal-rows__row cal-rows__row--vrij"><dt>17 mei 2027</dt><dd>Pinkstermaandag</dd></div>
             <div class="cal-rows__row cal-rows__row--vrij"><dt>30 juni 2027 om 12.10 uur</dt><dd>Start van de zomervakantie</dd></div>
-
-            </dl>
-          </div>
+          </dl>
         </div>
-        <div>
-          <div class="info info--warm">
-            <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M8 3v4M16 3v4M3 10h18"/></svg> Goed om te weten</h3>
-            <ul>
-              <li>Op woensdagnamiddag is er opvang in De Leeuwtjes.</li>
-              <li>Op een pedagogische studiedag is de opvang open — geef wel een seintje.</li>
-            </ul>
-          </div>
+      </div>
+        <div class="info info--warm">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M8 3v4M16 3v4M3 10h18"/></svg> Goed om te weten</h3>
+          <ul><li>Op woensdagnamiddag is er opvang in De Leeuwtjes.</li><li>Op een pedagogische studiedag is de opvang open — geef wel een seintje.</li></ul>
         </div>
       </div>
     </div>
@@ -325,63 +275,43 @@
         <h2 class="h2" id="afspraken-titel">Wat we van elkaar verwachten</h2>
         <p class="lead">Kleine afspraken die het schoolleven voor iedereen vlotter maken. De volledige regels staan in het schoolreglement.</p>
       </div>
-      <div class="acc">
-        <details>
-          <summary>Eten in de refter en op school <span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-          <div class="acc-body">
-            <p>In de eetzaal heeft elk kind een vaste plaats. Er wordt niet gesproken tijdens het eten. Voor kinderen die op school blijven eten, voorzien we geen drank — je kan je drinkfles wel bijvullen in de eetzaal.</p>
-            <p>Is je kind zijn lunchpakket vergeten, dan rekenen we op de solidariteit van de medeleerlingen.</p>
-            <p>Als groene school verwachten we een brooddoos, koekjesdoos, fruitdoos en drinkbus — allemaal met naam. Restjes afval gaat terug mee naar huis.</p>
-          </div>
-        </details>
-        <details>
-          <summary>Verjaardagen vieren <span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-          <div class="acc-body">
-            <p>Je kind mag trakteren voor zijn of haar verjaardag. We moedigen gezonde traktaties aan — koek, wafels, cake, fruit — en houden het sober. Drank of sapjes zijn niet toegestaan, snoep of speelgoed liever niet.</p>
-            <p>Wil je liever een geschenkje voor de klas geven in plaats van een traktatie? Dat kan: bespreek het even met de klasleerkracht.</p>
-            <p>Uitnodigingen voor verjaardagsfeestjes mogen enkel verspreid worden als de volledige klas uitgenodigd is.</p>
-          </div>
-        </details>
-        <details>
-          <summary>GSM, smartwatch en multimedia <span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-          <div class="acc-body">
-            <p>Het gebruik van gsm, smartwatch en multimedia op school is verboden, behalve voor pedagogische doeleinden. Kinderen die een toestel meebrengen, schakelen het uit aan de schoolpoort, laten het in de boekentas of geven het 's morgens aan de klasleerkracht, en schakelen het pas weer aan bij het verlaten van de school.</p>
-            <p>De school is niet verantwoordelijk voor schade of diefstal. Hou je je niet aan de afspraak, dan wordt het toestel ingenomen en na een gesprek teruggegeven.</p>
-          </div>
-        </details>
-        <details>
-          <summary>Bewegingsopvoeding <span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-          <div class="acc-body">
-            <p>Sportkledij en sportschoenen zijn verplicht: een wit T-shirt en een zwart shortje. Voor het vierde, vijfde en zesde leerjaar zijn sportschoenen met witte zolen verplicht, omdat er in De Passant geturnd wordt. Sportkledij van de school kan je via het secretariaat aankopen.</p>
-            <p>Het eerste, tweede en derde leerjaar hebben bewegingsopvoeding op maandag en donderdag, het vierde, vijfde en zesde leerjaar op dinsdag, woensdag en vrijdag.</p>
-          </div>
-        </details>
-        <details>
-          <summary>Huiswerk <span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-          <div class="acc-body">
-            <p>Huiswerk is een belangrijk onderdeel van het onderwijs en van het ‘leren leren’. We willen er de zelfstandigheid mee stimuleren, leren plannen, herhalen en inoefenen wat in de klas geleerd werd, en ouders betrekken bij het schoolgebeuren.</p>
-            <p>Huiswerk kan een taak, een les leren of een toets leren zijn, en kan elke dag. De klasleerkracht verduidelijkt het altijd. Kies thuis voor een vaste plaats en een vast moment in een rustige omgeving, en controleer regelmatig de agenda.</p>
-          </div>
-        </details>
-        <details>
-          <summary>Bibliotheek <span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span></summary>
-          <div class="acc-body">
-            <p>Vanaf de tweede kleuterklas brengen we regelmatig een bezoek aan de bibliotheek van Zoutleeuw — in de lagere school maandelijks. Lezen is goed voor kinderen: ze slaan kennis op, verruimen hun denken en trainen hun concentratie.</p>
-            <p>Geef je kind een handige draagtas mee die het hele schooljaar op school kan blijven.</p>
-          </div>
-        </details>
-      </div>
+      <ul class="acc">
+          <li><details>
+            <summary>Eten in de refter en op school <span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+            <div class="acc-body"><p>In de eetzaal heeft elk kind een vaste plaats. Er wordt niet gesproken tijdens het eten. Voor kinderen die op school blijven eten, voorzien we geen drank — je kan je drinkfles wel bijvullen in de eetzaal.</p><p>Is je kind zijn lunchpakket vergeten, dan rekenen we op de solidariteit van de medeleerlingen.</p><p>Als groene school verwachten we een brooddoos, koekjesdoos, fruitdoos en drinkbus — allemaal met naam. Restjes afval gaat terug mee naar huis.</p></div>
+          </details></li>
+          <li><details>
+            <summary>Verjaardagen vieren <span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+            <div class="acc-body"><p>Je kind mag trakteren voor zijn of haar verjaardag. We moedigen gezonde traktaties aan — koek, wafels, cake, fruit — en houden het sober. Drank of sapjes zijn niet toegestaan, snoep of speelgoed liever niet.</p><p>Wil je liever een geschenkje voor de klas geven in plaats van een traktatie? Dat kan: bespreek het even met de klasleerkracht.</p><p>Uitnodigingen voor verjaardagsfeestjes mogen enkel verspreid worden als de volledige klas uitgenodigd is.</p></div>
+          </details></li>
+          <li><details>
+            <summary>GSM, smartwatch en multimedia <span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+            <div class="acc-body"><p>Het gebruik van gsm, smartwatch en multimedia op school is verboden, behalve voor pedagogische doeleinden. Kinderen die een toestel meebrengen, schakelen het uit aan de schoolpoort, laten het in de boekentas of geven het 's morgens aan de klasleerkracht, en schakelen het pas weer aan bij het verlaten van de school.</p><p>De school is niet verantwoordelijk voor schade of diefstal. Hou je je niet aan de afspraak, dan wordt het toestel ingenomen en na een gesprek teruggegeven.</p></div>
+          </details></li>
+          <li><details>
+            <summary>Bewegingsopvoeding <span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+            <div class="acc-body"><p>Sportkledij en sportschoenen zijn verplicht: een wit T-shirt en een zwart shortje. Voor het vierde, vijfde en zesde leerjaar zijn sportschoenen met witte zolen verplicht, omdat er in De Passant geturnd wordt. Sportkledij van de school kan je via het secretariaat aankopen.</p><p>Het eerste, tweede en derde leerjaar hebben bewegingsopvoeding op maandag en donderdag, het vierde, vijfde en zesde leerjaar op dinsdag, woensdag en vrijdag.</p></div>
+          </details></li>
+          <li><details>
+            <summary>Huiswerk <span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+            <div class="acc-body"><p>Huiswerk is een belangrijk onderdeel van het onderwijs en van het ‘leren leren’. We willen er de zelfstandigheid mee stimuleren, leren plannen, herhalen en inoefenen wat in de klas geleerd werd, en ouders betrekken bij het schoolgebeuren.</p><p>Huiswerk kan een taak, een les leren of een toets leren zijn, en kan elke dag. De klasleerkracht verduidelijkt het altijd. Kies thuis voor een vaste plaats en een vast moment in een rustige omgeving, en controleer regelmatig de agenda.</p></div>
+          </details></li>
+          <li><details>
+            <summary>Bibliotheek <span class="plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></summary>
+            <div class="acc-body"><p>Vanaf de tweede kleuterklas brengen we regelmatig een bezoek aan de bibliotheek van Zoutleeuw — in de lagere school maandelijks. Lezen is goed voor kinderen: ze slaan kennis op, verruimen hun denken en trainen hun concentratie.</p><p>Geef je kind een handige draagtas mee die het hele schooljaar op school kan blijven.</p></div>
+          </details></li>
+        </ul>
     </div>
   </section>
 
-  <section class="section section--tight section--wit" aria-labelledby="cta-titel">
+  <section class="section section--wit section--tight" aria-labelledby="een-praktische-vraag-titel">
     <div class="wrap">
       <div class="cta">
         <div>
-          <h2 id="cta-titel">Een praktische vraag?</h2>
+          <h2 id="een-praktische-vraag-titel">Een praktische vraag?</h2>
           <p>Bel het secretariaat op 011 78 20 88 of mail naar de directie. We helpen je graag verder.</p>
         </div>
-        <a class="btn btn--wit" href="contact.html">Neem contact op <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn--wit" href="contact.html">Neem contact op <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </div>
     </div>
   </section>
@@ -389,7 +319,6 @@
 </main>
 
 <footer class="site-footer">
-
   <div class="site-footer__main">
     <div class="wrap">
       <div class="footer-grid">
@@ -421,12 +350,12 @@
       </div>
       <div class="footer-bottom">
         <p>© <span data-jaar>2026</span> Vrije Basisschool Sint-Leonardus — een school van Aura Scholen</p>
-        <p><a href="https://aurascholen.be/privacyverklaring/" rel="noopener" target="_blank">Privacyverklaring</a></p>
+        <p><a href="https://aurascholen.be/privacyverklaring/" rel="noopener">Privacyverklaring</a></p>
       </div>
     </div>
   </div>
 </footer>
 
-<script src="assets/js/aura.js?v=20261216b" defer></script>
+<script src="assets/js/aura.js" defer></script>
 </body>
 </html>

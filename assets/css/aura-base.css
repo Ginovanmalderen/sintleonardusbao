@@ -14,7 +14,6 @@
      tekst    .eyebrow .kicker .lead .prose .section-head .h2 .h2--xl .muted
      knoppen  .btn--primair/--secundair/--wit/--ghost-wit .btn-row .link-arrow
      blokken  .card .cards .pillar .info(--warm/--oranje/--paars) .docs .doc
-              .doc-preview
               .quick .locaties .locatie .fotoband .steps .team .facts
               .cal .cal-card .cal-rows .timeline .tabs/.tabpanel .acc .map
               .contact-cards .contact-card .cta (kaart) .cta--band (band)
@@ -462,17 +461,16 @@ a[href^="mailto:"].nu{white-space:normal;overflow-wrap:break-word}
 /* Geen decoratieve cirkels: die staan niet in het brandbook. In plaats daarvan
    het beeldmerk van de groep (balk met keep + bol, hetzelfde figuur als het
    favicon) boven de slogan. Het merk komt uit het officiële compacte logo,
-   vrijgezet als silhouet en als masker gebruikt. Het neemt de kleur van de
-   tekst over (currentColor): wit op de oranje band, bruin op oranje-300 — een
-   vaste bruine vulling viel op de donkere oranjeband weg en moest van Johan wit
-   (15-12-2026). */
+   vrijgezet als silhouet en als masker gebruikt, zodat het de kleur van de
+   tekst aanneemt (bruin op oranje-300) en niet als los logo op een gekleurde
+   achtergrond leest. */
 .band .slogan{margin-top:1.5rem; font-size:clamp(1.05rem, 1.8vw, 1.35rem); font-weight:800; letter-spacing:.02em}
 .band .slogan::before{
   content:""; display:block; flex:0 0 100%;
   width:clamp(44px, 4vw, 60px); height:clamp(44px, 4vw, 60px);
-  margin-bottom:.85rem; background:currentColor;
-  -webkit-mask:url(../img/aura-merk.png) no-repeat left center/contain;
-  mask:url(../img/aura-merk.png) no-repeat left center/contain;
+  margin-bottom:.85rem; background:var(--bruin);
+  -webkit-mask:url("../img/aura-merk.png") no-repeat left center/contain;
+  mask:url("../img/aura-merk.png") no-repeat left center/contain;
 }
 @media (max-width:860px){.band .inner{grid-template-columns:1fr; gap:22px}}
 /* De quote-band op de primaire kleur: 88 % wit haalt de contrastnorm niet op
@@ -878,10 +876,6 @@ table.data td strong{font-weight:700}
 .doc-arrow{margin-left:auto;color:var(--oranje);flex:none}
 .doc-arrow svg{width:18px;height:18px}
 .doc-icon{display:grid;place-items:center;flex:none;width:38px;height:44px;border-radius:6px;border:1.5px solid var(--bruin-12);font-size:.6rem;font-weight:800;letter-spacing:.04em;color:var(--bruin-80);background:#fff}
-/* Voorblad-miniatuur (eerste pagina van de pdf) in de plaats van het PDF-badge; de img is
-   200 px breed gerenderd (pypdfium2) en wordt hier op 64 px getoond. */
-.doc-preview{flex:none;width:64px;border-radius:4px;overflow:hidden;background:#fff;border:1px solid var(--bruin-12);box-shadow:0 1px 4px rgba(46,11,12,.14)}
-.doc-preview img{display:block;width:100%;height:auto}
 
 /* ---------- Utils ---------- */
 .nu{white-space:nowrap}
@@ -994,13 +988,13 @@ h4{font-size:1.05rem}
 .section--scheur::before{
   content:""; position:absolute; left:0; right:0; bottom:100%; height:var(--scheur-h);
   background:inherit; pointer-events:none;
-  -webkit-mask:url(../img/scheur-boven.svg) no-repeat 0 0/100% 100%;
-  mask:url(../img/scheur-boven.svg) no-repeat 0 0/100% 100%;
+  -webkit-mask:url("../img/scheur-boven.svg") no-repeat 0 0/100% 100%;
+  mask:url("../img/scheur-boven.svg") no-repeat 0 0/100% 100%;
 }
 
 .section--scheur-masker{
-  -webkit-mask-image:url(../img/scheur-boven.svg), linear-gradient(#000,#000);
-  mask-image:url(../img/scheur-boven.svg), linear-gradient(#000,#000);
+  -webkit-mask-image:url("../img/scheur-boven.svg"), linear-gradient(#000,#000);
+  mask-image:url("../img/scheur-boven.svg"), linear-gradient(#000,#000);
   -webkit-mask-repeat:repeat-x, no-repeat; mask-repeat:repeat-x, no-repeat;
   -webkit-mask-size:1440px var(--scheur-h), 100% calc(100% - var(--scheur-h));
   mask-size:1440px var(--scheur-h), 100% calc(100% - var(--scheur-h));
@@ -1009,8 +1003,8 @@ h4{font-size:1.05rem}
 
 /* Foto die onderaan in de volgende sectie uitrachelt */
 .foto--scheur{
-  -webkit-mask-image:url(../img/scheur-onder.svg), linear-gradient(#000,#000);
-  mask-image:url(../img/scheur-onder.svg), linear-gradient(#000,#000);
+  -webkit-mask-image:url("../img/scheur-onder.svg"), linear-gradient(#000,#000);
+  mask-image:url("../img/scheur-onder.svg"), linear-gradient(#000,#000);
   -webkit-mask-repeat:no-repeat, no-repeat; mask-repeat:no-repeat, no-repeat;
   -webkit-mask-size:100% var(--scheur-h), 100% calc(100% - var(--scheur-h));
   mask-size:100% var(--scheur-h), 100% calc(100% - var(--scheur-h));

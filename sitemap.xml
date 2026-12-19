@@ -7,7 +7,13 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://sintleonardusbao.aurascholen.be/contact.html</loc>
+    <loc>https://sintleonardusbao.aurascholen.be/onze-school.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sintleonardusbao.aurascholen.be/praktisch.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
@@ -19,19 +25,13 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://sintleonardusbao.aurascholen.be/contact.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://sintleonardusbao.aurascholen.be/inschrijven.html</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://sintleonardusbao.aurascholen.be/onze-school.html</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://sintleonardusbao.aurascholen.be/praktisch.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.8</priority>
