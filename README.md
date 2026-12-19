@@ -9,6 +9,27 @@ De map kan ongewijzigd op elke webserver of shared hosting gezet worden.
 - **Directie**: Tim Goutsmit · **companyName in Entra**: `SLZO` (203 accounts, oktober 2026)
 - **Oude site**: www.gvbszoutleeuw.be (Joomla) — vervangen door deze map
 
+### 19-12-2026 (Johan): kerstuitnodiging weg van de homepage, groepsfoto in de sectie Welkom
+
+- De reclame/uitnodiging van de leerlingenraad voor het kerstfeest van 18 december is van
+  `index.html`: de poster-miniatuur (`figure.poster#kerstfeest`), de link naar `#kerstfeest-groot`,
+  het lichtkader (`div.lichtkader#kerstfeest-groot`) en het inline script dat het kader bij elk
+  bezoek opensloeg, zijn alle drie verwijderd. Er staat niets meer over `kerstfeest` of
+  `lichtkader` in de html.
+- De figuur in de sectie Welkom is nu een gewone `figure.foto` met de **groepsfoto**:
+  `assets/img/groepsfoto.webp` (1200×900, 95 kB), gemaakt van
+  `~/brand/aura-scholen/fotos/sint-leonardus-bao-zoutleeuw/groepsfoto.jpg` (2000×1500, 392 kB,
+  het team in een kring rond de camera, samen een hartje met de handen). Geen link, geen zoom,
+  geen caption. Alt-tekst: "Het schoolteam van Sint-Leonardus staat in een kring rond de camera,
+  kijkt naar beneden en vormt met de handen samen een hartje tegen de lucht".
+- `school.css`: de `.poster`- en `.lichtkader`-regels (en hun commentaar) zijn geschrapt; gemeten
+  op 1440: figuur 530×397 px, 4:3, geen lightbox meer op de pagina. `?v=` van `school.css` →
+  `20261219a`; master `web/scholen/sint-leonardus-bao-zoutleeuw.css` gelijkgetrokken met de
+  siteversie.
+- De bestanden `assets/img/kerstfeest-leerlingenraad-2026.webp` (375 kB) en
+  `kerstfeest-leerlingenraad-2026-thumb.webp` (75 kB) blijven in `assets/img/` staan en zijn nu
+  unused assets; weg ermee kan op zijn woord. `seo.py --write` heeft `sitemap.xml` bijgewerkt.
+
 ### 17-12-2026 (Johan): foto pedagogisch project — rechte onderrand
 
 Op de live site (`sintleonardusbao.aurascholen.be`) draagt de foto `pedagogisch-project-033.webp` in

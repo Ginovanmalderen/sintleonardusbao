@@ -7,110 +7,32 @@
 <meta name="robots" content="noindex, follow">
 <meta name="theme-color" content="#ff6e00">
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="/assets/img/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="icon" href="/assets/img/favicon-512.png" sizes="512x512" type="image/png">
-<link rel="icon" href="/assets/img/favicon.ico" sizes="any">
-<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-<link rel="preload" href="/assets/fonts/opensans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/css/aura-base.css">
-<link rel="stylesheet" href="/assets/css/aura-platform.css">
-<link rel="stylesheet" href="/assets/css/school.css">
+<style>
+  .nf{max-width:44rem;margin:0 auto;padding:clamp(3rem,10vw,7rem) 1.5rem;text-align:left}
+  .nf h1{font-size:clamp(2rem,6vw,3.25rem);line-height:1.1;margin:0 0 1rem}
+  .nf p{font-size:1.125rem;line-height:1.6;max-width:34rem}
+  .nf ul{list-style:none;padding:0;margin:2rem 0 0;display:flex;flex-wrap:wrap;gap:.75rem}
+  /* Alleen de knoppen in de lijst zijn knoppen; de link in de voetregel is een gewone link. */
+  .nf ul a{display:inline-block;padding:.75rem 1.25rem;border-radius:999px;background:#cc4f02;color:#fff;font-weight:600;text-decoration:none}
+  .nf ul a.sec{background:transparent;color:#2e0b0c;box-shadow:inset 0 0 0 2px rgba(46,11,12,.18)}
+  .nf p a{color:#2e0b0c;text-decoration:underline}
+</style>
 </head>
 <body>
-<a class="skip" href="#main">Naar de inhoud</a>
-
-<div class="topbar">
-  <div class="wrap">
-    <div class="topbar-left">
-      <a href="tel:+3211782088" class="nu">011 78 20 88</a>
-      <span class="topbar-sep" aria-hidden="true">·</span>
-      <a href="mailto:directie.sintleonardusBaO@aurascholen.be" class="nu">directie.sintleonardusBaO@aurascholen.be</a>
-    </div>
-    <p class="topbar-right"><span class="status-dot" aria-hidden="true"></span> Inschrijven voor 2027-2028? Aanmelden kan vanaf 23 februari 2027</p>
-  </div>
-</div>
-
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a class="brand" href="/index.html" aria-label="Sint-Leonardus BaO – Zoutleeuw — naar de startpagina">
-      <img src="/assets/img/sint-leonardus-bao-zoutleeuw-kleur.svg" alt="Aura Scholen — SINT-LEONARDUS BaO – ZOUTLEEUW" width="723" height="145">
-    </a>
-    <button class="burger" type="button" aria-expanded="false" aria-controls="hoofdnav" aria-label="Menu openen"><span></span></button>
-    <nav class="nav" id="hoofdnav" aria-label="Hoofdnavigatie">
-      <ul>
-        <li><a href="/index.html">Welkom</a></li>
-        <li><a href="/onze-school.html">Onze school</a></li>
-        <li><a href="/praktisch.html">Praktisch</a></li>
-        <li><a href="/documenten.html">Documenten</a></li>
-        <li><a href="/contact.html">Contact</a></li>
-      </ul>
-      <a class="btn btn--primair" href="/inschrijven.html">Inschrijven</a>
-    </nav>
-  </div>
-</header>
-
-<main id="main" class="nf-pagina">
-  <section class="page-head" aria-labelledby="pagina-titel">
-    <div class="wrap">
-      <div class="inner">
-        <p class="eyebrow">Fout 404</p>
-        <h1 id="pagina-titel">Deze pagina bestaat niet (meer)</h1>
-        <p class="lead">De link is verouderd of er staat een tikfout in het adres. Ga terug naar de startpagina of kies hieronder een pagina.</p>
-      </div>
-    </div>
-  </section>
-  <section class="section section--wit">
-    <div class="wrap">
-      <div class="btn-row">
-        <a class="btn btn--primair" href="/index.html">Naar de startpagina</a>
-        <a class="btn btn--secundair" href="/index.html">Welkom</a>
-        <a class="btn btn--secundair" href="/onze-school.html">Onze school</a>
-        <a class="btn btn--secundair" href="/praktisch.html">Praktisch</a>
-        <a class="btn btn--secundair" href="/documenten.html">Documenten</a>
-      </div>
-    </div>
-  </section>
-
+<main id="main" class="nf">
+  <p style="font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#cc4f02;margin:0 0 1rem">Fout 404</p>
+  <h1>Deze pagina bestaat niet (meer)</h1>
+  <p>De link is verouderd of er is een tikfout in het adres. Ga terug naar de startpagina of gebruik een van de
+     vaste pagina's hieronder. Alle praktische informatie over Sint-Leonardus BaO – Zoutleeuw vind je onder Praktisch en Contact.</p>
+  <ul>
+    <li><a href="/">Naar de startpagina</a></li>
+    <li><a class="sec" href="/praktisch.html">Praktisch</a></li>
+    <li><a class="sec" href="/inschrijven.html">Inschrijven</a></li>
+    <li><a class="sec" href="/contact.html">Contact</a></li>
+    <li><a class="sec" href="/onze-school.html">Onze school</a></li>
+  </ul>
+  <p style="margin-top:3rem;font-size:.9rem;color:#5a4a44">Een site van Aura Scholen vzw · <a href="https://sintleonardusbao.aurascholen.be/" style="color:inherit">https://sintleonardusbao.aurascholen.be</a></p>
 </main>
-
-<footer class="site-footer">
-  <div class="site-footer__main">
-    <div class="wrap">
-      <div class="footer-grid">
-        <div>
-          <img class="logo" src="/assets/img/sint-leonardus-bao-zoutleeuw-wit.svg" alt="Aura Scholen — SINT-LEONARDUS BaO – ZOUTLEEUW" width="723" height="145" loading="lazy">
-          <p class="adres">Een school van Aura Scholen.<br>Kleuter- en lager onderwijs in Zoutleeuw.</p>
-        </div>
-        <div>
-          <h2>Navigatie</h2>
-          <ul>
-            <li><a href="/index.html">Welkom</a></li>
-            <li><a href="/onze-school.html">Onze school</a></li>
-            <li><a href="/praktisch.html">Praktisch</a></li>
-            <li><a href="/inschrijven.html">Inschrijven</a></li>
-            <li><a href="/documenten.html">Documenten</a></li>
-            <li><a href="/contact.html">Contact</a></li>
-          </ul>
-        </div>
-        <div>
-          <h2>Praktisch</h2>
-          <ul>
-            <li><a href="/praktisch.html#schooluren">Schooluren</a></li>
-            <li><a href="/praktisch.html#opvang">Opvang De Leeuwtjes</a></li>
-            <li><a href="/praktisch.html#vakanties">Vakanties 2026-2027</a></li>
-            <li><a href="/inschrijven.html#instapdata">Instapdata kleuters</a></li>
-            <li><a href="/documenten.html#schoolreglement">Schoolreglement</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>© <span data-jaar>2026</span> Vrije Basisschool Sint-Leonardus — een school van Aura Scholen</p>
-        <p><a href="https://aurascholen.be/privacyverklaring/" rel="noopener">Privacyverklaring</a></p>
-      </div>
-    </div>
-  </div>
-</footer>
-
-<script src="/assets/js/aura.js" defer></script>
 </body>
 </html>
